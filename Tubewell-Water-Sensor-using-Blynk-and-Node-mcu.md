@@ -1,6 +1,8 @@
 # Tubewell Water Sensor #
 
-![dashboard look](https://github.com/deepaklohia/Arduino-and-IoT-Projects/assets/57560249/fec3941f-8548-4385-a368-cc446a81e498)
+![Screenshot 2024-07-08 at 9 27 59 PM](https://github.com/deepaklohia/Arduino-and-IoT-Projects/assets/57560249/abae2933-8385-4f38-8d7c-7e4510be5bfc)
+![Screenshot 2024-07-08 at 9 28 11 PM](https://github.com/deepaklohia/Arduino-and-IoT-Projects/assets/57560249/1e4be284-cae4-4614-bec1-c8a66e2aa7e2)
+
 
 ### HOW TO USE ###
 STEP-1. Create _Blynk Account_ and Create a Template . Copy your Template ID and Template Name.
